@@ -19,7 +19,7 @@ const serviceIcons: Record<ServiceIconName, JSX.Element> = {
 
 export function Services() {
   return (
-    <section id="services" className="bg-muted/40 scroll-mt-16 py-24">
+    <section id="services" className="scroll-mt-16 py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="What I do"

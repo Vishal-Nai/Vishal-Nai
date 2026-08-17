@@ -27,6 +27,7 @@ export const socials = [
     icon: "linkedin",
   },
   { label: "X (Twitter)", href: "https://x.com/vishalnai56", icon: "x" },
+  { label: "Cursor", href: "https://cursor.com/@vishalnai56", icon: "cursor" },
   { label: "Linktree", href: "https://linktr.ee/vishalnai", icon: "linktree" },
   {
     label: "Stack Overflow",
@@ -41,6 +42,65 @@ export const stats = [
   { value: 8, suffix: "+", label: "Years of experience" },
   { value: 25, suffix: "+", label: "Projects on GitHub" },
   { value: 2, suffix: "", label: "Tech communities" },
+] as const
+
+export const differentiators = [
+  {
+    title: "Official Cursor Ambassador",
+    description:
+      "One of Cursor's community ambassadors — I lead Cursor Ahmedabad and organized a hackathon that drew 1100+ registrations and 35 finalist teams building AI solutions.",
+  },
+  {
+    title: "AI-native engineering workflow",
+    description:
+      "I don't just talk about AI — I build with it daily: 100M+ tokens and dozens of AI agents orchestrated through Cursor to ship faster without cutting corners.",
+  },
+  {
+    title: "True end-to-end ownership",
+    description:
+      "Frontend, backend, and cloud in one pair of hands — from React interfaces to Node.js APIs to AWS serverless (Lambda, API Gateway, DynamoDB) in production.",
+  },
+  {
+    title: "Community builder & mentor",
+    description:
+      "GDG Ahmedabad volunteer, hackathon judge, and workshop host — I invest in the developer community and bring that teaching mindset to every team I join.",
+  },
+] as const
+
+// Fill in exact date ranges as preferred; the UI renders whatever is here.
+export const experience = [
+  {
+    company: "Cox Automotive",
+    role: "Senior Software Engineer",
+    period: "Present",
+    description:
+      "Building and scaling web platforms for one of the world's largest automotive services companies — React, Node.js, TypeScript, and AWS at enterprise scale.",
+    current: true,
+  },
+  {
+    company: "Cursor",
+    role: "Ambassador · Community",
+    period: "Present",
+    description:
+      "Representing Cursor in India: leading the Cursor Ahmedabad community, running workshops and hackathons, and teaching developers AI-assisted engineering.",
+    current: true,
+  },
+  {
+    company: "Simform",
+    role: "Lead Engineer",
+    period: "Earlier",
+    description:
+      "Promoted from Senior Software Engineer to Lead Engineer. Led feature teams delivering client products across healthcare, eCommerce, and database-monitoring domains.",
+    current: false,
+  },
+  {
+    company: "IntelliMedia Networks",
+    role: "Full Stack Developer",
+    period: "Career start",
+    description:
+      "Where the journey began — built live-streaming and media web applications end-to-end with the MERN stack and grew into a full product engineer.",
+    current: false,
+  },
 ] as const
 
 export const services = [
@@ -175,6 +235,7 @@ export const projects = [
 
 export const navLinks = [
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
   { label: "Services", href: "#services" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },

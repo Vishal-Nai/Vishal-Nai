@@ -31,7 +31,7 @@ function SkillsMarquee() {
 
 export function Skills() {
   return (
-    <section id="skills" className="scroll-mt-16 py-24">
+    <section id="skills" className="bg-muted/40 scroll-mt-16 py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Skills"

@@ -1,9 +1,10 @@
+import { BadgeCheck } from "lucide-react"
 import { useInView, useReducedMotion } from "motion/react"
 import { useEffect, useRef, useState } from "react"
 
 import { Reveal, SectionHeading } from "@/components/reveal"
 import { Card, CardContent } from "@/components/ui/card"
-import { profile, stats } from "@/lib/data"
+import { differentiators, profile, stats } from "@/lib/data"
 
 const COUNT_UP_DURATION_MS = 1400
 
@@ -74,6 +75,25 @@ export function About() {
               </Reveal>
             ))}
           </div>
+        </div>
+
+        <div className="mt-16 grid gap-5 sm:grid-cols-2">
+          {differentiators.map((item, index) => (
+            <Reveal key={item.title} delay={index * 0.08}>
+              <div className="flex gap-3">
+                <BadgeCheck
+                  className="text-brand-from mt-0.5 size-5 shrink-0"
+                  aria-hidden="true"
+                />
+                <div>
+                  <h3 className="font-semibold">{item.title}</h3>
+                  <p className="text-muted-foreground mt-1 text-sm leading-relaxed">
+                    {item.description}
+                  </p>
+                </div>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>
