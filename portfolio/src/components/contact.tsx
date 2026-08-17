@@ -18,8 +18,27 @@ export function Contact() {
     return () => clearTimeout(timer)
   }, [copied])
 
-  const copyEmail = async () => {
-    await navigator.clipboard.writeText(profile.email)
+  const copyEmail = () => {
+    // Legacy path for browsers where the async Clipboard API is
+    // unavailable or blocked by permissions.
+    const fallbackCopy = () => {
+      const textarea = document.createElement("textarea")
+      textarea.value = profile.email
+      textarea.style.position = "fixed"
+      textarea.style.opacity = "0"
+      document.body.appendChild(textarea)
+      textarea.select()
+      document.execCommand("copy")
+      textarea.remove()
+    }
+
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(profile.email).catch(fallbackCopy)
+    } else {
+      fallbackCopy()
+    }
+    // Update feedback synchronously so the UI never stalls on a
+    // pending clipboard permission prompt.
     setCopied(true)
   }
 
